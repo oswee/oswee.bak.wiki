@@ -1,3 +1,10 @@
+### 18-Aug-2019
+Merged Develop to Master and recreated develop from master.
+Found nice Docker container to spin up Kafka suite for development [landoop/fast-data-dev](https://hub.docker.com/r/landoop/fast-data-dev).
+
+Can't figure out how to deal with *.proto and vendors. I think, vendoring, if used, should be located at root of the project, but this means that all protoc shell scripts at any directory level should point to root vendor, which will lead to `--proto_path=../../../../../../../../../../vendor` kinda thing and i don't like that.
+General thought is to have all IDLs and Protobufs at some constant location so all sub-domains could use it. Currently Proto-stuff are hidden inside of application/service directory, which i feel is not right.
+
 ### 17-Aug-2019
 Made some small project reorganization and moved code from /domain to /internal. Introduced high level domains
 like /core, /shipping, /web.
