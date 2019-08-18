@@ -1,6 +1,6 @@
 > Latest activity/paragraph @ top.
 ### 18-Aug-2019
-Moved `/build` directory out of service to root level. Modified Docker. :) It think i like the shape project start to take.
+Moved `/build` directory out of service to root level. Modified Docker. :) It think, I like the shape of project it start to take.
 
 Moved `proto` stuff at top level `/api` directory. Feels right.
 
