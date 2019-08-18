@@ -1,4 +1,4 @@
-> Latest activity @ top.
+> Latest activity/paragraph @ top.
 ### 18-Aug-2019
 Moved `/build` directory out of service to root level. Modified Docker. :) It think i like the shape project start to take.
 
