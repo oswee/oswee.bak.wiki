@@ -11,8 +11,8 @@ Can't figure out how to deal with *.proto and vendors. I think, vendoring, if us
 General thought is to have all IDLs and Protobufs at some constant location so all sub-domains could use it. Currently Proto-stuff are hidden inside of application/service directory, which i feel is not right.
 
 ### 17-Aug-2019
-Made some small project reorganization and moved code from /domain to /internal. Introduced high level domains
-like /core, /shipping, /web.
+Made some small project reorganization and moved code from `/domain` to `/internal`. Introduced high level domains
+like `/core`, `/shipping`, `/web`.
 Somehow it feels right direction.
 
 Spending a lot of time to learning about high level Git workflows. Experimenting. Probably f***d up this repository history. But at least it still works. :D
