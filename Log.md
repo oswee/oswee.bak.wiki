@@ -1,4 +1,9 @@
+> Latest activity @ top.
 ### 18-Aug-2019
+Moved `/build` directory out of service to root level. Modified Docker. :) It think i like the shape project start to take.
+
+Moved `proto` stuff at top level `/api` directory. Feels right.
+
 Merged Develop to Master and recreated develop from master.
 Found nice Docker container to spin up Kafka suite for development [landoop/fast-data-dev](https://hub.docker.com/r/landoop/fast-data-dev).
 
