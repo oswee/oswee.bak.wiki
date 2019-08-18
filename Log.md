@@ -3,6 +3,8 @@ Made some small project reorganization and moved code from /domain to /internal.
 like /core, /shipping, /web.
 Somehow it feels right direction.
 
+Spending a lot of time to learning about high level Git workflows. Experimenting. Probably f***d up this repository history. But at least it still works. :D
+
 ### 12-Aug-2019
 Currently managed to Dockerize `./domains/public/` (UPD: Renamed to `/internal/web/public`) (multi-stage scratch build) which is public frontend.
 I think i will split front-end in two parts.
