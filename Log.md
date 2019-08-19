@@ -1,4 +1,7 @@
 > Latest activity/paragraph @ top.
+### 19-Aug-2019
+Today spending time on reading about Haxagonal architecture.
+
 ### 18-Aug-2019
 Moved `/build` directory out of service to root level. Modified Docker. :) It think, I like the shape of project it start to take.
 
