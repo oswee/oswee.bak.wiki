@@ -2,11 +2,11 @@
 ### 19-Aug-2019
 By reading all this... it kinda makes sense to me, but it's hard to build mental map expressed in Go code and Git repository structure.
 
-Today spending time on reading about Haxagonal architecture.
-
 [DDD, Hexagonal, Onion, Clean, CQRS, … How I put it all together](https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/)
 
 [Go Hex Arch](http://www.joeldholmes.com/post/go-hex-arch/)
+
+Today spending time on reading about Haxagonal architecture.
 
 ### 18-Aug-2019
 Moved `/build` directory out of service to root level. Modified Docker. :) It think, I like the shape of project it start to take.
