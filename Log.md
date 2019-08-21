@@ -1,4 +1,9 @@
 > Latest activity/paragraph @ top.
+### 21-Aug-2019
+Yesterday and today still spending time on browsing Google and reading about Clean, Hex, Onion, Port & Adapters architectures.
+Definitely feel that this is direction i want to move on as none of my earlier attempts to bring in at least some structure into project was totally failing. None of them felt right.
+Hardest part is to find practical examples in Go. There are some, but they all incorporate some level of modification on each. Naming. Folder structure. None of them feels right.
+
 ### 19-Aug-2019
 By reading all this... it kinda makes sense to me, but it's hard to build mental map expressed in Go code and Git repository structure.
 
