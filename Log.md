@@ -1,4 +1,9 @@
 > Latest activity/paragraph @ top.
+### 24-Aug-2019
+Yesterday and today pretty much did nothing. Feeling frustrated that every sample repository i find in GitHub are pretty much a garbage from perspective of project management and ability to scale it. Every of them shows only one aspect and lacks many other important aspects of idiomatic Clean/Hex arch.
+Collected bunch of Chrome tabs and trying to combine everything.
+Nothing to commit. :( 
+
 ### 21-Aug-2019
 Yesterday and today still spending time on browsing Google and reading about Clean, Hex, Onion, Port & Adapters architectures.
 Definitely feel that this is direction i want to move on as none of my earlier attempts to bring in at least some structure into project was totally failing. None of them felt right.
