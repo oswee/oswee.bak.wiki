@@ -1,4 +1,8 @@
 > Latest activity/paragraph @ top.
+### 27-Aug-2019
+Last days spending time on reading [The Programming Language](http://www.gopl.io/) and watching [Ultimate Go Programming](https://www.oreilly.com/library/view/ultimate-go-programming/9780135261651/)
+No coding
+
 ### 24-Aug-2019
 Yesterday and today pretty much did nothing. Feeling frustrated that every sample repository i find in GitHub are pretty much a garbage from perspective of project management and ability to scale it. Every of them shows only one aspect and lacks many other important aspects of idiomatic Clean/Hex arch.
 Collected bunch of Chrome tabs and trying to combine everything.
