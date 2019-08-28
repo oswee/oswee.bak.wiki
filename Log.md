@@ -1,4 +1,7 @@
 > Latest activity/paragraph @ top.
+### 28-Aug-2019
+In order to understand project architecture today spending time on learning about Go interfaces and composition.
+
 ### 27-Aug-2019
 Last days spending time on reading [The Programming Language](http://www.gopl.io/) and watching [Ultimate Go Programming](https://www.oreilly.com/library/view/ultimate-go-programming/9780135261651/)
 No coding
