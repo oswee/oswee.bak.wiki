@@ -1,4 +1,9 @@
 > Latest activity/paragraph @ top.
+### 01-Sep-2019
+After some talk in Slack, it seems that monorepo will not be the best choice.
+Started to see, how i can set up multiple repositories.
+Not sure, should i use single repository per sub-domain and include all services (gateway, command, event-handler, denormalizer, query, etc) int that single repository OR i should create separate repository for every single service.
+
 ### 28-Aug-2019
 In order to understand project architecture today spending time on learning about Go interfaces and composition.
 
