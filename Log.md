@@ -1,4 +1,9 @@
 > Latest activity/paragraph @ top.
+### 03-Sep-2019
+Not sure how to manage now this Log, as I sliced this project into several repositories.
+Probably i will leave this repository just to capture some of my progress, interesting resources or... whatever.
+Basically today mostly working to structure protobuf API repository. Reading on Uber and Google style-guides.
+
 ### 01-Sep-2019
 After some talk in Slack, it seems that monorepo will not be the best choice.
 Started to see, how i can set up multiple repositories.
